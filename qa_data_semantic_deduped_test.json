@@ -1,0 +1,130 @@
+[
+  {
+    "question": "What is the general role of 'testing' in automotive technology from an auto-electrician's perspective?",
+    "answer": "In automotive technology, testing involves examination and inspection processes crucial for detecting malfunctions and maintaining electrical systems and components."
+  },
+  {
+    "question": "Give an example of a specific test an auto-electrician might perform mentioned in the text.",
+    "answer": "An ignition test is a specific example of a test an auto-electrician might perform to diagnose issues with the vehicle's ignition system."
+  },
+  {
+    "question": "What is 'subjective testing' and what methods does it include for an auto-electrician?",
+    "answer": "Subjective testing involves inspection procedures that rely on sensory perception, such as visual inspections for wiring damage, operational assessments of components, and tactile evaluation for issues like excessive heat or loose connections."
+  },
+  {
+    "question": "What does \"objective testing\" imply in the context of auto-electrical diagnostics?",
+    "answer": "Objective testing in auto-electrical diagnostics means using instruments and equipment to gather quantifiable data (e.g., voltage readings, current draw, resistance values) to accurately identify and diagnose electrical system issues, rather than relying on subjective observations."
+  },
+  {
+    "question": "What kind of general equipment is essential for performing objective tests in auto-electrics?",
+    "answer": "Essential general equipment for objective testing in auto-electrics includes various measuring and test equipment such as multimeters, oscilloscopes, circuit testers, and battery/alternator load testers."
+  },
+  {
+    "question": "How should an electrical 'measured value' be expressed to be complete and unambiguous?",
+    "answer": "An electrical 'measured value' should be expressed as a numerical value followed by its appropriate unit, such as '12.5 Volts (V)' or '5 Amperes (A)', to be complete and unambiguous."
+  },
+  {
+    "question": "In auto-electrical diagnostics, what constitutes a 'measured value'?",
+    "answer": "A 'measured value' is the actual quantitative reading obtained from an electrical test, such as voltage, current, or resistance, presented as a numeric value along with its unit (e.g., 12.6V, 5A, 10\u00ce\u00a9)."
+  },
+  {
+    "question": "Why is it critical for an auto-electrician to compare a measured electrical quantity with a reference?",
+    "answer": "Comparing a measured quantity with a known reference (e.g., a manufacturer's specification or a baseline reading) allows an auto-electrician to accurately assess if a component or circuit is operating within its normal parameters or if a fault condition exists."
+  },
+  {
+    "question": "What is the primary purpose of using a gauge in auto-electrical diagnostics and repair?",
+    "answer": "A gauge is employed to determine whether the dimensions and shape of an electrical component or related test item lie within a specified tolerance zone."
+  },
+  {
+    "question": "How do gauges typically present their results when checking for dimensional tolerances in auto-electrical applications?",
+    "answer": "Gauges provide a simple, non-numeric determination such as 'GO' (meaning within tolerance) or 'NO-GO' (meaning outside tolerance)."
+  },
+  {
+    "question": "When performing auto-electrical testing, what is considered the 'workpiece (test item)'?",
+    "answer": "The 'workpiece (test item)' refers to the specific component, part, or circuit within a vehicle's electrical system that is currently being examined or measured."
+  },
+  {
+    "question": "What are the general categories of equipment utilized for measurements and tests in auto-electrical systems?",
+    "answer": "For auto-electrical measurements and tests, the equipment generally includes measuring instruments, gauges, and various auxiliary equipment. These instruments can be material measures or feature displays."
+  },
+  {
+    "question": "What type of measuring instruments are commonly used in auto-electrics that feature a display?",
+    "answer": "Measuring instruments with displays commonly used in auto-electrics include callipers, micrometers, dial gauges, and protractors."
+  },
+  {
+    "question": "For what specific task might an auto-electrician use a feeler gauge?",
+    "answer": "An auto-electrician might use a feeler gauge to accurately measure small gaps or clearances, such as spark plug gaps or relay contact gaps."
+  },
+  {
+    "question": "How do measuring instruments with displays indicate the measured value to the user?",
+    "answer": "Measuring instruments with displays indicate the measured value using display scales and a moving indicator or needle."
+  },
+  {
+    "question": "In auto-electrical diagnostics, what is the primary role of a digital numeric display on a multimeter or diagnostic tool?",
+    "answer": "A digital numeric display provides clear, precise numerical readouts of electrical values such as voltage, resistance, or current, essential for accurate analysis and troubleshooting of vehicle circuits and components."
+  },
+  {
+    "question": "What is the practical application of an 'extension probe' as auxiliary equipment for an auto-electrician?",
+    "answer": "An extension probe allows an auto-electrician to access and take accurate electrical measurements from hard-to-reach connectors, terminals, or wiring harnesses within a vehicle's confined spaces without damaging insulation or components."
+  },
+  {
+    "question": "Why might an auto-electrician utilize a measuring stand or specialized holder during electrical component testing?",
+    "answer": "An auto-electrician might use a measuring stand or specialized holder to secure a component (e.g., a battery, a sensor) or test equipment, providing stability and freeing their hands for intricate or long-duration diagnostic procedures."
+  },
+  {
+    "question": "What is the conversion factor from inches to millimeters, a common unit for automotive dimensions like wheels and tires?",
+    "answer": "One inch (1\") is equivalent to 25.4 millimeters (mm)."
+  },
+  {
+    "question": "Why is understanding the conversion between inches and millimeters important for an auto-electrician?",
+    "answer": "Auto-electricians may encounter dimensions specified in inches (e.g., for wheel/tire-related sensors or components) and need to convert them to metric units like millimeters for precise work or compatibility."
+  },
+  {
+    "question": "What common small metric unit is derived from the meter and frequently used for precise measurements in automotive electrical components?",
+    "answer": "The millimeter (mm), where 1 meter equals 1,000 millimeters, is a common unit for precise measurements such as wire diameters or small component sizes."
+  },
+  {
+    "question": "What defines a measurement error in an auto-electrical context?",
+    "answer": "A measurement error occurs when the measured value derived from a procedure is imprecise, showing a deviation from the true or precise quantity of the electrical parameter being measured."
+  },
+  {
+    "question": "What are the common sources of measurement errors an auto-electrician might encounter?",
+    "answer": "Primary sources of measurement errors include imperfections in the object being measured, user error in handling measuring instruments, imperfections in the measuring instruments themselves, and environmental influences."
+  },
+  {
+    "question": "How can imperfections in an auto-electrical component lead to measurement inaccuracies?",
+    "answer": "Imperfections in a measured object, such as manufacturing traces like burrs or scoring on wiring or terminals, can cause an auto-electrician to obtain imprecise readings from their diagnostic instruments."
+  },
+  {
+    "question": "What is the risk of positioning a measuring instrument at an angle when taking measurements as an auto-electrician?",
+    "answer": "Positioning a measuring instrument at an angle can result in inaccurate readings, leading to incorrect diagnoses of component dimensions, clearances, or other parameters."
+  },
+  {
+    "question": "Why should an auto-electrician avoid applying excessive force when using measuring tools?",
+    "answer": "Applying excessive force can deform delicate components, compress flexible parts, or damage the measuring instrument itself, leading to inaccurate readings and potential component failure."
+  },
+  {
+    "question": "How do contaminants on electrical measuring surfaces or connections impact diagnostic accuracy?",
+    "answer": "Contaminants such as dirt, grease, or corrosion on multimeter probes, test leads, or component terminals can create high resistance, leading to inaccurate voltage, current, or resistance readings and potentially misdiagnosis."
+  },
+  {
+    "question": "In what ways can thermal influences affect electrical measurements and component performance in a vehicle?",
+    "answer": "Heat from hands, engine operation, or ambient temperature can change the electrical resistance of wires and components, affect battery output, and alter sensor readings, causing measurement errors or intermittent operational issues."
+  },
+  {
+    "question": "What is parallax error, and how can an auto-electrician minimize it when using analog test equipment?",
+    "answer": "Parallax error is an inaccuracy in reading an analog scale caused by viewing the indicator from an angle. To minimize it, an auto-electrician should always view the meter's needle directly from above, perpendicular to the scale."
+  },
+  {
+    "question": "How does parallax error affect accuracy when reading analog meters in auto-electric work?",
+    "answer": "Parallax error occurs when the technician\u00e2\u20ac\u2122s eye is not aligned directly above the needle, causing an incorrect reading. It affects accuracy by making the measured value appear higher or lower than it actually is."
+  },
+  {
+    "question": "How do environmental factors like temperature impact an auto-electrician's diagnostic measurements?",
+    "answer": "Environmental temperature variations can lead to thermally induced measurement errors, affecting the accuracy of readings from diagnostic tools for voltages, resistances, or sensor outputs."
+  },
+  {
+    "question": "Why is it important for an auto-electrician to periodically calibrate their measuring instruments?",
+    "answer": "Baseline adjustment (calibration) ensures that measuring instruments provide accurate and reliable readings, which is crucial for precise troubleshooting and diagnosis of electrical system faults."
+  }
+]

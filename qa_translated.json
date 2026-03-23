@@ -1,0 +1,194 @@
+[
+  {
+    "question": "What is the general role of 'testing' in automotive technology from an auto-electrician's perspective?",
+    "answer": "In automotive technology, testing involves examination and inspection processes crucial for detecting malfunctions and maintaining electrical systems and components.",
+    "urdu_question": "آٹو موٹیو ٹکنالوجی کے بارے میں ایک آٹو الیکٹرانکس کارکن کے نقطہ نظر سے ٹیسٹنگ کا کیا اہم رول ہے ؟",
+    "urdu_answer": "آٹوموٹیو ٹکنالوجی میں ٹیسٹنگ ، خرابی کی نشاندہی اور الیکٹرک سسٹم اور اجزاء کے رکھ رکھاؤ کے لئے اہم جانچ اور معائنہ عمل ہے ۔"
+  },
+  {
+    "question": "Give an example of a specific test an auto-electrician might perform mentioned in the text.",
+    "answer": "An ignition test is a specific example of a test an auto-electrician might perform to diagnose issues with the vehicle's ignition system.",
+    "urdu_question": "ایک مخصوص ٹیسٹ کی مثال بتائیے کہ کیا وہ آٹو الیکٹریکل تیار کرسکتی ہے جو اس متن میں مذکور ہے ۔",
+    "urdu_answer": "ایک آئیگنیشن ٹیسٹ ایک مخصوص مثال ہے جس کا کام گاڑی کے آئیگنیشن سسٹم سے متعلق مسائل کی تشخیص کے لئے کیا جائے گا ۔"
+  },
+  {
+    "question": "What is 'subjective testing' and what methods does it include for an auto-electrician?",
+    "answer": "Subjective testing involves inspection procedures that rely on sensory perception, such as visual inspections for wiring damage, operational assessments of components, and tactile evaluation for issues like excessive heat or loose connections.",
+    "urdu_question": "کیا ہے ذیلی ٹیسٹنگ اور اسے ایک آٹو الیکٹریکلian کے لئے کیسے شامل کیا ہے ۔",
+    "urdu_answer": "Subjective ٹیسٹنگ ان جانچ کے طریقہ کار پر مبنی ہے ، جو سینسری مشاہدہ پر مبنی ہیں ، مثلاً گیبلنگ کی خرابی کے لئے بصری جانچ ، متعلقہ سازوسامان کے آپریشنل تجزیہ اور اضافی حرارت یا کھولے کنکشن جیسے مسائل کے لئے ٹھوس تجزیہ شامل ہے ۔"
+  },
+  {
+    "question": "What does \"objective testing\" imply in the context of auto-electrical diagnostics?",
+    "answer": "Objective testing in auto-electrical diagnostics means using instruments and equipment to gather quantifiable data (e.g., voltage readings, current draw, resistance values) to accurately identify and diagnose electrical system issues, rather than relying on subjective observations.",
+    "urdu_question": "آٹو الیکٹریکل ڈائگنوسٹک کے بارے میں نقطہ نظر میں جائز ٹیسٹنگ کا مطلب کیا ہے ؟",
+    "urdu_answer": "آٹو الیکٹرک ڈائگنوسکس میں غرضی ٹیسٹنگ کا مطلب یہ ہے کہ آٹو الیکٹرک سسٹم سے متعلق مسائل کو درست طور پر پہچاننے اور ان کا تشخيص کرنے کے لئے انڈینٹس اور آلات کو استعمال کیا جائے ۔"
+  },
+  {
+    "question": "What kind of general equipment is essential for performing objective tests in auto-electrics?",
+    "answer": "Essential general equipment for objective testing in auto-electrics includes various measuring and test equipment such as multimeters, oscilloscopes, circuit testers, and battery/alternator load testers.",
+    "urdu_question": "آٹو الیکٹرک کے شعبے میں بصیرت طور پر ٹیسٹ کرنے کے لئے کس طرح کا عام سازو سامان لازمی ہے ؟",
+    "urdu_answer": "آٹو الیکٹرک میں بنیادی جانچ کے لئے ضروری عام سازو سامان میں مختلف مینوفیکچرنگ اور جانچ کا سامان شامل ہے ۔ اس میں میمیٹرر ، اوسٹی لوسکوپ ، سیکشن ٹیسٹر اور بیٹری یا الٹرنیٹر لیڈ ٹیسٹر شامل ہیں ۔"
+  },
+  {
+    "question": "How should an electrical 'measured value' be expressed to be complete and unambiguous?",
+    "answer": "An electrical 'measured value' should be expressed as a numerical value followed by its appropriate unit, such as '12.5 Volts (V)' or '5 Amperes (A)', to be complete and unambiguous.",
+    "urdu_question": "ایک مکمل اور غیر منصفانہ بجلی کی قیمت کا اظہار کیسے کیا جائے ؟",
+    "urdu_answer": "الیکٹرک کی مالیت کو اعدادی مالیت کے طور پر بیان کرنا چاہئے ۔ یہ مالیت مکمل اور غیر منصفانہ ہونی چاہئے جیسے یہ ہے ۔"
+  },
+  {
+    "question": "In auto-electrical diagnostics, what constitutes a 'measured value'?",
+    "answer": "A 'measured value' is the actual quantitative reading obtained from an electrical test, such as voltage, current, or resistance, presented as a numeric value along with its unit (e.g., 12.6V, 5A, 10Ω).",
+    "urdu_question": "آٹو الیکٹریکل ڈائگنوسٹکس میں قیمت کو کیا سمجھتا ہے ؟",
+    "urdu_answer": "الیکٹریکل ٹیسٹ سے حاصل کی گئی اصل مقدار یعنی فروڈ ، کنکشن یا رسپانس کو اس کی یونٹ کے ساتھ اعدادی قدر کے طور پر پیش کیا جاتا ہے ( جیسے ،... ،. ،."
+  },
+  {
+    "question": "Why is it critical for an auto-electrician to compare a measured electrical quantity with a reference?",
+    "answer": "Comparing a measured quantity with a known reference (e.g., a manufacturer's specification or a baseline reading) allows an auto-electrician to accurately assess if a component or circuit is operating within its normal parameters or if a fault condition exists.",
+    "urdu_question": "ایک خود کار الیکٹرانک دان کے لئے کیا ضروری ہے کہ وہ پیمایا گیا الیکٹرانک مقدار کا حوالہ کے ساتھ موازنہ کرے ؟",
+    "urdu_answer": "ایک جانکاری شدہ مقدار کو ایک معلوم حوالہ ( مثلاً ایک مینوفیکچر کی مخصوصی یا بنیادی سطح کی جانکاری ) کے ساتھ موازنہ کرنے سے ایک آٹو الیکٹریکلian صحیح طور پر اس کا جائزہ لے سکتا ہے کہ کوئی حصہ یا سرکل اپنے معمول کے پیمانے کے اندر کام کر رہا ہے یا اگر خرابی کی صورت میں موجود ہے ۔"
+  },
+  {
+    "question": "What is the primary purpose of using a gauge in auto-electrical diagnostics and repair?",
+    "answer": "A gauge is employed to determine whether the dimensions and shape of an electrical component or related test item lie within a specified tolerance zone.",
+    "urdu_question": "آٹو الیکٹرک ڈائگناسٹک اور مرمت میں گیج کا استعمال کرنے کا بنیادی مقصد کیا ہے ؟",
+    "urdu_answer": "یہ جاننے کے لئے جیوگ استعمال ہوتا ہے کہ آیا ایک الیکٹرکل عنصر یا اس سے متعلق ٹیسٹ آٹ مخصوص ٹیکوٹائز زون کے اندر ہے یا نہیں ۔"
+  },
+  {
+    "question": "How do gauges typically present their results when checking for dimensional tolerances in auto-electrical applications?",
+    "answer": "Gauges provide a simple, non-numeric determination such as 'GO' (meaning within tolerance) or 'NO-GO' (meaning outside tolerance).",
+    "urdu_question": "آٹو الیکٹرکل ایپلی کیشنوں میں تھریما ٹکنالوجی کا جائزہ لینے کے دوران گواڈز اپنے نتائج کی وضاحت کیسے کرتے ہیں ۔",
+    "urdu_answer": "گروپس ایک سادہ عدد ، غیرشماری اندازہ فراہم کرتے ہیں جیسے جی او ( ٹیکل لوجی کے اندر ) یا جی او ( ٹیکل لوجی کے باہر ) ۔"
+  },
+  {
+    "question": "In the context of auto-electrical diagnostics, what does a 'measured value' represent?",
+    "answer": "A 'measured value' is the specific numerical result obtained from a test or observation of an auto-electrical component or circuit, such as a voltage reading or resistance value.",
+    "urdu_question": "آٹو الیکٹرک ڈائگنوسٹکس کے تناظر میں ایک معیاری قدر کیا دکھائی دیتا ہے ؟",
+    "urdu_answer": "ایک خود کار الیکٹرک عنصر یا سرکل کی جانچ یا مشاہدہ سے حاصل کردہ خصوصی اعدادی نتیجہ ہے ۔ مثال کے طور پر درجہ حرارت کی جانچ یا اسپانسر ویلیو ۔"
+  },
+  {
+    "question": "When performing auto-electrical testing, what is considered the 'workpiece (test item)'?",
+    "answer": "The 'workpiece (test item)' refers to the specific component, part, or circuit within a vehicle's electrical system that is currently being examined or measured.",
+    "urdu_question": "آٹو الیکٹرک ٹیسٹنگ کے دوران کارپیٹ ( ٹیسٹ آٹ ) کو کیا کہا جاتا ہے ؟",
+    "urdu_answer": "کارپیٹ ( ٹیسٹ ایٹ ایٹ ) ایک گاڑی کے الیکٹرکل نظام کے اندر ایک مخصوص حصہ یا سیکشن کا نام ہے جسے اس وقت جانچ یا پیمائش کی جارہی ہے ۔"
+  },
+  {
+    "question": "What are the general categories of equipment utilized for measurements and tests in auto-electrical systems?",
+    "answer": "For auto-electrical measurements and tests, the equipment generally includes measuring instruments, gauges, and various auxiliary equipment. These instruments can be material measures or feature displays.",
+    "urdu_question": "آٹو الیکٹرک سسٹم میں جانچ اور ٹیسٹنگ کے لئے استعمال شدہ سازو سامان کی عام زمرے کیا ہیں ؟",
+    "urdu_answer": "آٹو الیکٹرک سے متعلق جانچ اور ٹیسٹ کے لئے سازوسامان میں معمولاً پیمانوں کا معائنہ کرنے والے انڈینٹس ، گیج اور مختلف معاون آلات شامل ہوتے ہیں ۔ یہ انڈینٹس میٹک میٹکس یا فیچر ڈسپلےچ ہو سکتے ہیں ۔"
+  },
+  {
+    "question": "What type of measuring instruments are commonly used in auto-electrics that feature a display?",
+    "answer": "Measuring instruments with displays commonly used in auto-electrics include callipers, micrometers, dial gauges, and protractors.",
+    "urdu_question": "آٹو الیکٹرک کے تحت ایک ڈسپلے کی شکل میں کس طرح کے میسورنگ انسٹرومنٹس عام طور پر استعمال ہوتے ہیں ؟",
+    "urdu_answer": "آٹو الیکٹرک میں عام طور پر استعمال ہونے والے ڈسپلے کے ساتھ میسور کرنے والے آلات جیسے کالیپر ، مائیکرو میٹر ، ڈائیل گیج اور پروٹیکٹر شامل ہیں ۔"
+  },
+  {
+    "question": "For what specific task might an auto-electrician use a feeler gauge?",
+    "answer": "An auto-electrician might use a feeler gauge to accurately measure small gaps or clearances, such as spark plug gaps or relay contact gaps.",
+    "urdu_question": "کیا خصوصی کام کے لئے ایک آٹو الیکٹرک سائنس دان دھاگے کا استعمال کر سکتا ہے ؟",
+    "urdu_answer": "ایک آٹو الیکٹرانک ماہر چھوٹے گڈس یا کلیئرنس مثلاً spark plug گڈس یا ریل رابط گڈس کا صحیح اندازہ لگانے کے لئے اسپنر گیج کا استعمال کر سکتا ہے ۔"
+  },
+  {
+    "question": "How do measuring instruments with displays indicate the measured value to the user?",
+    "answer": "Measuring instruments with displays indicate the measured value using display scales and a moving indicator or needle.",
+    "urdu_question": "کس طرح ڈسپلے کے ساتھ میسور کرنے والے انڈیکس صارفین کو میسور کی گئی قدر سے ظاہر کرتے ہیں ؟",
+    "urdu_answer": "ڈسپلےنگ scale اور متحرک انڈیکس یا نگلی کے استعمال سے پیمائش شدہ قدر کی نشاندہی کی جاتی ہے ۔"
+  },
+  {
+    "question": "In auto-electrical diagnostics, what is the primary role of a digital numeric display on a multimeter or diagnostic tool?",
+    "answer": "A digital numeric display provides clear, precise numerical readouts of electrical values such as voltage, resistance, or current, essential for accurate analysis and troubleshooting of vehicle circuits and components.",
+    "urdu_question": "آٹو الیکٹریکل ڈائگنوسٹکس میں کثیر میٹر یا ڈجیٹل ڈائگنوسٹک ٹولس پر ڈیجیٹل اعدادی ڈسپلے کا بنیادی کردار کیا ہے ؟",
+    "urdu_answer": "ڈیجیٹل عددی ڈسپلےر ، بجلی کی اقدار مثلاً رفتار ، قوت یا موجودہ کی واضح اور صحیح شماری کا کام کرتا ہے ۔ یہ کام گاڑی کے سیکشنوں اور اجزاء کے صحیح تجزیہ اور پیچیدگی کے لئے ضروری ہے ۔"
+  },
+  {
+    "question": "What is the practical application of an 'extension probe' as auxiliary equipment for an auto-electrician?",
+    "answer": "An extension probe allows an auto-electrician to access and take accurate electrical measurements from hard-to-reach connectors, terminals, or wiring harnesses within a vehicle's confined spaces without damaging insulation or components.",
+    "urdu_question": "کیا آٹو الیکٹرانک کے لئے معاون آلات کے طور پر ایک اضافی آزمائش کی عملی ضرورت ہے ؟",
+    "urdu_answer": "ایک اضافی آزمائش سے ایک خود کار الیکٹرانک دان تک رسائی حاصل کرنے کے قابل ہے کہ وہ گاڑی کے احاطہ شدہ خلاء میں بغیر نقصان پہنچانے والے سازوسامان یا حصہوں کے ، سخت سے قابل رسائی کنکٹروں ، ٹرمینلوں یا وسیلے سے صحیح الیکٹرانک اندازہ حاصل کرسکے ۔"
+  },
+  {
+    "question": "Why might an auto-electrician utilize a measuring stand or specialized holder during electrical component testing?",
+    "answer": "An auto-electrician might use a measuring stand or specialized holder to secure a component (e.g., a battery, a sensor) or test equipment, providing stability and freeing their hands for intricate or long-duration diagnostic procedures.",
+    "urdu_question": "الیکٹرک کیمیکلز ٹیسٹنگ کے دوران کوئی آٹو الیکٹرک سنٹر یا اسپیشلائزڈ ہال کا استعمال کیوں کرے گا ؟",
+    "urdu_answer": "ایک آٹو الیکٹریکلian ایک حصہ ( مثلاً بیٹری یا سینسر ) یا ٹیسٹ سازو سامان کو محفوظ رکھنے کے لئے ایک میسور اسٹینڈ یا اس کے خصوصی ڈنڈے کا استعمال کر سکتا ہے تاکہ اسے استحکام فراہم کر سکے اور اس سے ان کے ہاتھوں کو دراز مدت کے تشخیصی عمل کے لئے آزاد کر سکے ۔"
+  },
+  {
+    "question": "What is the conversion factor from inches to millimeters, a common unit for automotive dimensions like wheels and tires?",
+    "answer": "One inch (1\") is equivalent to 25.4 millimeters (mm).",
+    "urdu_question": "انچوں اور ٹائیوں جیسی آٹوموٹیو ٹکنالوجی کی ٹکنالوجی کے لئے ایک مشترکہ یونٹ کیا ہے ؟",
+    "urdu_answer": "ایک سینٹی میٹر ( میٹر ) کی مساوی ۔"
+  },
+  {
+    "question": "Why is understanding the conversion between inches and millimeters important for an auto-electrician?",
+    "answer": "Auto-electricians may encounter dimensions specified in inches (e.g., for wheel/tire-related sensors or components) and need to convert them to metric units like millimeters for precise work or compatibility.",
+    "urdu_question": "آٹو الیکٹرانک کے لئے انچوں اور میٹروں کے درمیان تبدیلی کو سمجھنا کیوں اہم ہے",
+    "urdu_answer": "آٹو الیکٹرانکس کام کرنے والے افراد انچوں کی تناسب کا سامنا کریں گے ( مثلاً ٹائیر سے متعلق سینسر یا حصہوں کے لئے ) اور ان کو میٹرک یونٹوں کی شکل میں تبدیل کرنے کی ضرورت ہو گی ، جس سے وضاحتی کام یا باہمی مفاہمت ممکن ہو ۔"
+  },
+  {
+    "question": "What common small metric unit is derived from the meter and frequently used for precise measurements in automotive electrical components?",
+    "answer": "The millimeter (mm), where 1 meter equals 1,000 millimeters, is a common unit for precise measurements such as wire diameters or small component sizes.",
+    "urdu_question": "کیا عام چھوٹے میٹرک یونٹ ہے جو میٹرک سے حاصل ہوتا ہے اور جسے اکثر آٹوموٹیو الیکٹرکل کاپٹروں میں وضاحتی پیمائش کے لئے استعمال کیا جاتا ہے ؟",
+    "urdu_answer": "میٹرو گرام ( ایم ایم ) ، جہاں ایک میٹر کا مساوی فاصلہ ؍ میٹر کے برابر ہے ۔ یہ فاصلہ ؍ میٹر یا چھوٹے سے حصہ کی سائز کے تعین کے لئے ایک عام یونٹ ہے ۔"
+  },
+  {
+    "question": "What defines a measurement error in an auto-electrical context?",
+    "answer": "A measurement error occurs when the measured value derived from a procedure is imprecise, showing a deviation from the true or precise quantity of the electrical parameter being measured.",
+    "urdu_question": "آٹو الیکٹرک کے تناظر میں پیمائشی خطا کو کیا سمجھتا ہے ؟",
+    "urdu_answer": "پیمائشی غلطی اس وقت ہوتی ہے جب پیمائشی طریقہ سے حاصل کی جانے والی مالیت کی غلط یا صحیح مقدار میں کمی واقع ہو ، جس کے نتیجے میں پیمائشی پیمائشی مقدار میں کمی واقع ہو ۔"
+  },
+  {
+    "question": "What are the common sources of measurement errors an auto-electrician might encounter?",
+    "answer": "Primary sources of measurement errors include imperfections in the object being measured, user error in handling measuring instruments, imperfections in the measuring instruments themselves, and environmental influences.",
+    "urdu_question": "آٹو الیکٹرانک کا سامنا کرنے کے عام اسباب کیا ہیں ؟",
+    "urdu_answer": "پیمائش کی غلطیوں کے اہم ذرائع میں اشیاء کی پیمائش میں خرابی ، اشیاء کو پیمائش کرنے میں صارف کی غلطی ، خود پیمائش کرنے میں خرابی اور ماحولیاتی اثرات شامل ہیں ۔"
+  },
+  {
+    "question": "How can imperfections in an auto-electrical component lead to measurement inaccuracies?",
+    "answer": "Imperfections in a measured object, such as manufacturing traces like burrs or scoring on wiring or terminals, can cause an auto-electrician to obtain imprecise readings from their diagnostic instruments.",
+    "urdu_question": "کیا ایک خود کار الیکٹرک عنصر میں غلطیوں کی وجہ سے پیمانے میں غلطیاں پیدا ہو سکتی ہیں ؟",
+    "urdu_answer": "ایک پیمائی چیز میں خرابی جیسے بررس یا ٹرمینلوں پر اسکورنگ وغیرہ کی مینوفیکچرنگ ، اس سے ایک آٹو الیکٹرانک سنٹر سے غیرمعمولی reading حاصل کرنے کا امکان ہوتا ہے ۔"
+  },
+  {
+    "question": "What is the risk of positioning a measuring instrument at an angle when taking measurements as an auto-electrician?",
+    "answer": "Positioning a measuring instrument at an angle can result in inaccurate readings, leading to incorrect diagnoses of component dimensions, clearances, or other parameters.",
+    "urdu_question": "آٹو الیکٹرانک جاننے کے طور پر کیا خطرات ہیں کہ ایک میسورڈ انسٹرومنٹ انجن کو ایک نقطہ پر کھڑا کردیں گے ؟",
+    "urdu_answer": "ایک اونچائی پر ایک میسورنگ انسٹرکچر کو رکھا جائے گا ، جس کے نتیجے میں خواندگی غلط ہو سکتی ہے ، جس کے نتیجے میں حصہ کی تناسب ، کلیئرنس یا دیگر پارامیٹر کی جانکاری غلط ہو سکتی ہے ۔"
+  },
+  {
+    "question": "Why should an auto-electrician avoid applying excessive force when using measuring tools?",
+    "answer": "Applying excessive force can deform delicate components, compress flexible parts, or damage the measuring instrument itself, leading to inaccurate readings and potential component failure.",
+    "urdu_question": "آٹو الیکٹرانک انجن کے استعمال میں زیادہ زور کے استعمال سے گریز کرنا کیوں چاہئے ؟",
+    "urdu_answer": "افراطی قوت کے استعمال سے حساس حصوں کو خراب کرسکتے ہیں ، ٹھوس ٹھوس حصوں کو کم کرسکتے ہیں یا میسور کرنے والے آلات کو نقصان پہنچاسکتے ہیں ، جس کے نتیجے میں غلط اعداد و شمار اور ممکنہ حصوں کی ناکامی ہوتی ہے ۔"
+  },
+  {
+    "question": "How do contaminants on electrical measuring surfaces or connections impact diagnostic accuracy?",
+    "answer": "Contaminants such as dirt, grease, or corrosion on multimeter probes, test leads, or component terminals can create high resistance, leading to inaccurate voltage, current, or resistance readings and potentially misdiagnosis.",
+    "urdu_question": "کیسے الیکٹرک میسورنگ کی سطحوں یا کنکشنوں میں آلودگی کا اثر پڑتا ہے تشخیص کی درستگی پر ؟",
+    "urdu_answer": "ملٹی میٹر کی پرزوں ، ٹیسٹ لیڈ یا کاسٹ ٹرمینل میں پائے جانے والے زہریلے ذرات جیسے ریت ، گریس یا چکوسہ کی آمیزش سے اعلیٰ قوت پیدا کی جاسکتی ہے ، جس کے نتیجے میں غلطولتاژ ، موجودہ یا قوت سے متعلق reading اور ممکنہ طور پر تشخیص غلط ہوسکتی ہے ۔"
+  },
+  {
+    "question": "In what ways can thermal influences affect electrical measurements and component performance in a vehicle?",
+    "answer": "Heat from hands, engine operation, or ambient temperature can change the electrical resistance of wires and components, affect battery output, and alter sensor readings, causing measurement errors or intermittent operational issues.",
+    "urdu_question": "کس طرح حرارتی اثرات ایک گاڑی کے الیکٹرک پیمائش اور اجزاء کی کارکردگی کو متاثر کرتے ہیں ۔",
+    "urdu_answer": "ہاتھ سے ، انجن کے عمل سے یا ماحولیاتی درجہ حرارت سے سیموں اور اجزاء کے بجلی کی صلاحیت میں تبدیلی پیدا کرسکتی ہے ، بیٹری output میں اثر انداز ہوتی ہے اور سینسروں کی جانکاری میں تبدیلی پیدا کرسکتی ہے ۔"
+  },
+  {
+    "question": "What is parallax error, and how can an auto-electrician minimize it when using analog test equipment?",
+    "answer": "Parallax error is an inaccuracy in reading an analog scale caused by viewing the indicator from an angle. To minimize it, an auto-electrician should always view the meter's needle directly from above, perpendicular to the scale.",
+    "urdu_question": "آٹو الیکٹریکل کا استعمال کرتے ہوئے اسے کس طرح کم کیا جاسکتا ہے ۔",
+    "urdu_answer": "پیاللاکس خطا ایک ایسا خطا ہے جو ایک analog گریڈ کے اشارے کو ایک زاویے سے دیکھ کر پڑھنے میں ہوتی ہے ۔ اس خطا کو کم کرنے کے لئے ایک آٹو الیکٹریکلian میٹر کی دہلی کو ہمیشہ پیاللاکس کی جانب سے دیکھتا ہے ۔"
+  },
+  {
+    "question": "How do environmental factors like temperature impact an auto-electrician's diagnostic measurements?",
+    "answer": "Environmental temperature variations can lead to thermally induced measurement errors, affecting the accuracy of readings from diagnostic tools for voltages, resistances, or sensor outputs.",
+    "urdu_question": "آٹوelectrician کی تشخیصی پیمائشوں پر کیسے ماحولیاتی عوامل اثر انداز ہوتے ہیں",
+    "urdu_answer": "ماحولیاتی درجہ حرارت میں تبدیلیوں کے نتیجے میں ٹھوس پیمانے پر پیمائشی غلطیوں کا ارتکاب ممکن ہو سکتا ہے ، جس کا اثر ریڈیول ٹولس ، ریڈیولس یا سینسروں کی پیمائش کی درست معلومات پر ہوتا ہے ۔"
+  },
+  {
+    "question": "Why is it important for an auto-electrician to periodically calibrate their measuring instruments?",
+    "answer": "Baseline adjustment (calibration) ensures that measuring instruments provide accurate and reliable readings, which is crucial for precise troubleshooting and diagnosis of electrical system faults.",
+    "urdu_question": "ایک خود کار الیکٹرانک ماہر کے لئے کیوں وقتاً فوقتاً اپنے موازنہ آلات کا calibra کرنا ضروری ہے ؟",
+    "urdu_answer": "بیک لائن ایڈیکشن ( کابل ریٹنگ ) اس بات کو یقینی بناتا ہے کہ میسور کرنے والے آلات صحیح اور بروقت اعداد و شمار فراہم کرتے ہیں ، جو بجلی کے نظام کی خرابیوں کی وضاحت اور تشخیص کے لئے انتہائی اہم ہیں ۔"
+  }
+]
